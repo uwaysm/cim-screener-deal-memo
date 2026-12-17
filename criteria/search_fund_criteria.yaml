@@ -1,0 +1,13 @@
+ebitda:
+  min: 1000000
+  max: 5000000
+revenue_growth:
+  min: 0
+ebitda_margin:
+  min: 0.15
+asking_multiple:
+  max: 5.5
+customer_concentration:
+  max: 0.25
+location:
+  allowed: [NSW, VIC, QLD, SA, WA, TAS, ACT, NT]
