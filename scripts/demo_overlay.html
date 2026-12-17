@@ -1,0 +1,76 @@
+<style>
+  #demo-pointer {
+    position: fixed; top: -2px; left: -2px; z-index: 2147483645;
+    pointer-events: none; filter: drop-shadow(0 2px 2px #15334466);
+  }
+  #demo-card {
+    position: fixed; inset: 0; z-index: 2147483646; pointer-events: none;
+    display: grid; place-items: center; color: #153344;
+    background: radial-gradient(ellipse at center, white 30%, #e2f3f0);
+    font: 26px/1.45 'DejaVu Sans', sans-serif; transition: opacity .45s;
+  }
+  #demo-sync { position:absolute; top:0; left:0; width:48px; height:48px; background:#505050; }
+  #demo-card:not(.credits) .closing, #demo-card.credits .opening,
+  #demo-card.files svg, #demo-card:not(.files) section { display:none; }
+  #demo-card.credits svg, #demo-card.files section { animation: arrive .5s ease-out; }
+  @keyframes arrive { from { opacity: 0; transform: translateY(12px); } }
+  #demo-card section { display:flex; align-items:center; gap:74px; margin-bottom:85px; }
+  #demo-card img { height:765px; box-shadow:0 12px 46px #15334426; }
+  #demo-card strong { font-size:42px; letter-spacing:-1px; }
+  #demo-card small { display:block; color:#006b60; font-size:21px; font-weight:bold; }
+  #demo-card table {
+    margin: 28px 0; font: inherit; border-collapse: collapse;
+    box-shadow: 0 12px 36px #15334410;
+  }
+  #demo-card td, #demo-card th {
+    padding: 16px 25px; text-align:right; font-variant-numeric:tabular-nums;
+  }
+  #demo-card th { background: #153344; color: white; }
+  #demo-card tr:nth-child(even) { background: #e7f4f3; }
+  #demo-card tr:nth-child(odd) { background: white; }
+  #demo-card :is(th, td):first-child { text-align:left; }
+  .stMainBlockContainer { padding-bottom: 165px !important; }
+  #demo-footer {
+    position: fixed; inset: auto 0 0 0; height: 145px; pointer-events: none;
+    background: linear-gradient(transparent, white 37%); z-index: 9999;
+  }
+</style>
+<div id="demo-footer"></div>
+<svg id="demo-pointer" width="26" height="32" style="transform:translate(-50px,-50px)">
+  <path d="M2 2 L3 25 L9 19 L14 30 L19 28 L14 17 L23 17 Z"
+        fill="#153344" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+</svg>
+<div id="demo-card">
+  <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"
+       text-anchor="middle" font-family="DejaVu Sans" fill="#153344">
+    <defs>
+      <g id="demo-pages" fill="none" stroke="#007767" stroke-width="2" opacity=".15">
+        <rect width="390" height="500" rx="26"/>
+        <rect x="31" y="31" width="390" height="500" rx="26"/>
+        <rect x="62" y="62" width="390" height="500" rx="26"/>
+      </g>
+    </defs>
+    <use href="#demo-pages" transform="translate(-355 -255) rotate(-27 300 350)"/>
+    <use href="#demo-pages" transform="translate(1955 1255) rotate(180) rotate(-27 300 350)"/>
+    <g transform="translate(800 234)" stroke="#007767" stroke-width="5" fill="none"
+       stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-65" y="-62" width="104" height="136" rx="10" fill="#dcf3ee" stroke="none"/>
+      <path d="M-48 -78 H20 L56 -42 V47 Q56 58 45 58 H-38 Q-48 58 -48 48 Z" fill="white"/>
+      <path d="M20 -78 V-42 H56 M-26 -39 H-4 M-26 -14 H31 M-26 11 H0"/>
+      <circle cx="45" cy="44" r="37" fill="#007767"/>
+      <path d="M27 44 L40 57 L63 31" stroke="white" stroke-width="7"/>
+    </g>
+    <text x="800" y="390" font-size="22" letter-spacing="3" font-weight="bold" fill="#006b60">DEAL SOURCING  ·  SEARCH FUNDS &amp; PRIVATE EQUITY</text>
+    <text x="800" y="511" font-size="70" font-weight="bold" letter-spacing="-2">CIM Screener and Deal Memo Drafter</text>
+    <text class="opening" x="800" y="610" font-size="32">Check a deal against your criteria and draft a one-page memo with page references.</text>
+    <text class="opening" x="800" y="790" font-size="32" font-weight="bold">Uways Minty</text>
+    <g class="closing">
+      <text x="800" y="615" font-size="46" font-weight="bold" letter-spacing="-1" fill="#006b60">github.com/uwaysm/cim-screener-deal-memo</text>
+      <text x="800" y="790" font-size="32" font-weight="bold">Built by Uways Minty</text>
+      <text x="800" y="844" font-size="25">Sample data is fictional</text>
+    </g>
+    <rect x="755" y="711" width="90" height="5" rx="2.5" fill="#007767"/>
+  </svg>
+  <section></section>
+  <div id="demo-sync"></div>
+</div>

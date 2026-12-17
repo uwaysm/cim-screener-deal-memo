@@ -1,0 +1,56 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "A broker sends over a deal. Is it worth a meeting? Let's turn the sales document into a one page investment memo.",
+    "caption": ""
+  },
+  {
+    "id": "sample",
+    "action": "choose_sample",
+    "narration": "We'll open the sample for a dental group in Brisbane. It reports annual revenue of nine point nine million dollars.",
+    "caption": "Brisbane dental group · A$9.9 million in annual revenue"
+  },
+  {
+    "id": "evidence",
+    "action": "show_evidence",
+    "narration": "How much comes from one customer? Each figure comes with the page and the original wording. On page one, the largest customer accounts for thirty eight per cent.",
+    "caption": "Page 1 shows one customer accounts for 38% of revenue"
+  },
+  {
+    "id": "score",
+    "action": "show_score",
+    "narration": "Our buyer sets a limit of twenty five per cent. The group misses that test and meets just two of the six criteria.",
+    "caption": "Only 2 of the buyer’s 6 criteria are met"
+  },
+  {
+    "id": "risks",
+    "action": "show_risks",
+    "narration": "There are seven red flags. Revenue fell by ten per cent last year. And the founder is the only person who holds the licence.",
+    "caption": "Falling sales and reliance on the founder raise concerns"
+  },
+  {
+    "id": "memo",
+    "action": "show_memo",
+    "narration": "The draft memo puts three years of figures alongside the asking price. It recommends passing on the deal, with the final call left to the analyst.",
+    "caption": "The draft explains why the buyer might walk away"
+  },
+  {
+    "id": "notes",
+    "action": "add_question",
+    "narration": "Before making that call, I'd add one question for the broker. When does the largest customer's contract come up for renewal?",
+    "caption": "Add a question for the broker to the memo"
+  },
+  {
+    "id": "export",
+    "action": "download_files",
+    "narration": "The one page memo is ready to share. I'll also download the Excel workbook, so a colleague can check the figures against the original document.",
+    "caption": "Download the memo and the figures behind it"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "You can try the project on GitHub. It runs offline with fictional sample deals.",
+    "caption": ""
+  }
+]
