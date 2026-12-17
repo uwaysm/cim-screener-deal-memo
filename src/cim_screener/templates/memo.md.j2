@@ -1,0 +1,42 @@
+# {{ deal.name }}
+Draft for human review · **{{ result.recommendation }}**
+
+## Business snapshot
+{{ cite('services') }} · {{ cite('location') }} · {{ cite('employees') }} employees
+{{ cite('ownership') }} · Sale reason — {{ cite('reason_for_sale') }}
+{{ cite('recurring_revenue') }} recurring revenue · Largest customer {{ cite('customer_concentration') }}
+
+## Financial summary
+| AUD | {% for year in deal.history %}{{ year }} | {% endfor %}{{ '\n' -}}
+| --- | {% for year in deal.history %}---: | {% endfor %}{{ '\n' -}}
+{% for key in fields %}
+| {{ label(key) }} | {% for row in deal.history.values() %}{{ display(key, row[key].value) ~ ' (p.' ~ row[key].page ~ ')' if key in row else 'Unknown' }} | {% endfor %}{{ '\n' -}}
+{% endfor %}
+
+## Valuation
+Asking price {{ cite('asking_price') }} · {{ cite('asking_multiple') }} reported EBITDA · Add-backs {{ cite('add_backs') }}
+
+## Criteria scorecard
+{% for check in result.checks %}
+- {{ check.criterion }} — {{ check.status }} · {{ check.reason }}{{ ' (p.' ~ check.page ~ ')' if check.page else '' }}
+{% endfor %}
+
+## Red flags
+{% for flag in result.flags %}
+- {{ flag.risk }}{{ ' (p.' ~ flag.page ~ ')' if flag.page else '' }}
+{% else %}
+No rule triggered.
+{% endfor %}
+Disclosed risks — {{ cite('risks') }}
+
+## Key questions for management
+- Which contracts renew in the next year and what would affect retention?
+- Which adjustments can you reconcile to invoices and the general ledger?
+
+## Recommendation
+**{{ result.recommendation }}** — Pass on two or more failed checks. Review any other failure, unknown or flag. Otherwise proceed to NDA.
+{% if notes %}
+
+## Analyst notes
+{{ notes }}
+{% endif %}
