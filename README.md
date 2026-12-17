@@ -1,8 +1,6 @@
 # CIM Screener and Deal Memo Drafter
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the CIM Screener and Deal Memo Drafter dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/7851e7f7-13f6-4ba5-82ef-5d761509cc41
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 18 sec)](docs/media/demo.mp4)
 
